@@ -16,7 +16,7 @@ tags:
 ## 快速开始
 **不要开代理，不要开代理，不要开代理！**
 - 关闭手机的 GMS，最好将Google系应用停用
-- 安装指定版本的 [Werable](../source/files/galaxy-watch9-connect/Werable.apk "Werable") (包名：com.samsung.android.app.watchmanager，版本名：2.2.59.24061361)
+- 安装指定版本的 [Werable](../files/galaxy-watch9-connect/Werable.apk "Werable") (包名：com.samsung.android.app.watchmanager，版本名：2.2.59.24061361)
 - 打开手机蓝牙，**在设置中的蓝牙界面完成与手表的配对**
 - 打开Werable后，正常情况下会弹出要求更新Werable，在软件内更新(**切勿走Google Play渠道更新**) 
 - 接下来，走正常配对流程，期间Werable会自动下载 Watch Manager 和 Wear OS by Google(包名：com.google.android.wearable.app.cn 版本号：2.68.201.724051215.le)(安装后均点击完成，不要打开)
@@ -39,7 +39,7 @@ tags:
 以下问题均为本人尝试过程中遇到的 ~~(三星的小巧思)~~
 
 #### 此手机不支持该手表
-![此手机不支持该手表](../source/images/galaxy-watch9-connect/1.webp)
+![此手机不支持该手表](../images/galaxy-watch9-connect/1.webp)
 此问题为直接在软件内连接导致，三星手表和手机要求为同一销售区域(如国行手机只能连接国行手表，如港行手机只能连接港行手表) ~~(三星的小巧思)~~
 
 #### Werable内点击配对手表无反应
@@ -49,7 +49,7 @@ tags:
 此处我出现过两个问题，一个是跳转后自动打开的Google Play显示无该应用，一个是能正常下载，下载后仍旧无法使用，推测为这种方式下载的 Watch Manager 版本不对，对国行手机不支持
 
 #### Google服务条款处闪退
-![Google服务条款处闪退](../source/images/galaxy-watch9-connect/2.webp)
+![Google服务条款处闪退](../images/galaxy-watch9-connect/2.webp)
 疑似为GMS是阉割版导致的
 
 ## 鸣谢
